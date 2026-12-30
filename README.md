@@ -1,5 +1,7 @@
 # Spaghetti Detection on a Raspberry Pi — self-hosted Obico
 
+> К сожалению, этого описания пока нет на русском. Его можно перевести самостоятельно, например встроенным переводчиком браузера.
+
 Failed-print ("spaghetti") detection running entirely on a Raspberry Pi 4, with no
 dependency on The Spaghetti Detective cloud. Camera → Klipper/Moonraker → local Obico
 server → ML model on the Pi's own CPU. Nothing leaves the machine.
